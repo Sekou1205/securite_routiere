@@ -179,4 +179,4 @@ Python, DuckDB, pandas, statsmodels, scikit-learn, Streamlit, Plotly.
 ## Auteur
 
 OULARE Sekou, diplômé en mathématiques et sciences des données.
-[LinkedIn : [lien à ajouter](https://www.linkedin.com/in/s%C3%A9kou-oular%C3%A9-a3297b2ba/)]
+[LinkedIn : [lien](https://www.linkedin.com/in/s%C3%A9kou-oular%C3%A9-a3297b2ba/)]
