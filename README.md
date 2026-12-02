@@ -2,7 +2,7 @@
 
 Analyse de 276 137 accidents corporels de la circulation : où, quand et dans quelles conditions ils sont les plus graves, de la donnée brute au dashboard.
 
-**Dashboard en ligne :** [lien à ajouter après le déploiement]
+**Dashboard en ligne :** [https://securiteroutiere-3wa9s6qnxm68c5i7hvjwpl.streamlit.app/]
 
 ![Aperçu du dashboard](docs/apercu.png)
 
@@ -179,4 +179,4 @@ Python, DuckDB, pandas, statsmodels, scikit-learn, Streamlit, Plotly.
 ## Auteur
 
 OULARE Sekou, diplômé en mathématiques et sciences des données.
-[LinkedIn : [lien](https://www.linkedin.com/in/s%C3%A9kou-oular%C3%A9-a3297b2ba/)]
+[LinkedIn : (https://www.linkedin.com/in/s%C3%A9kou-oular%C3%A9-a3297b2ba/)]
