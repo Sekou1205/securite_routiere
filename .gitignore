@@ -1,0 +1,13 @@
+@"
+data/
+*.duckdb
+*.duckdb.wal
+__pycache__/
+"@ | Set-Content -Encoding ascii .gitignore
+
+mkdir .streamlit -Force
+@"
+[theme]
+base = "light"
+primaryColor = "#C0392B"
+"@ | Set-Content -Encoding ascii .streamlit\config.toml
